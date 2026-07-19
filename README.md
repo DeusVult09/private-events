@@ -52,7 +52,7 @@ Users  can:
 - SQLite3
 - Devise
 - ERB
-- RESTful routing
+- RESTful routes
 - ActiveRecord associations
 
 ---
@@ -79,7 +79,7 @@ Users  can:
 
 ### 1. Devise Infinite Redirect Loop
 
-One of the most difficult bugs occurred after authentication setup.
+One of the most difficult bugs happened after authentication setup.
 
 Problem:
 - `/users/sign_in` redirected infinitely
@@ -91,10 +91,10 @@ Cause:
 - Rails thought `/users/sign_in` as `UsersController#show`
 
 Fix:
-- moved `devise_for :users` above all user routes()
+- moved `devise_for :users` above all user routes
 
-lesson learned:
-- Rails route order matters a lot
+Lesson learned:
+- Rails route order is very important
 - Devise routes should usually appear before other overlapping resource routes
 
 ---
@@ -127,8 +127,8 @@ rails db:drop db:create db:migrate
 ```
 
 Lesson learned:
-- `schema.rb` is a generated database snapshot
-- stale schema state can keep incorrect foreign keys
+- `schema.rb` is a generated database screen shot
+- old schema can keep wrong foreign keys
 
 ---
 
@@ -136,7 +136,7 @@ Lesson learned:
 
 Problem:
 - users could attend the same event several times
-- dashboard displayed duplicate attendance requests
+- dashboard displayed the same attendance requests
 
 Fix:
 - added uniqueness validation:
@@ -151,7 +151,7 @@ add_index :attendances, [:attendee_id, :event_id], unique: true
 
 Lesson learned:
 - validations alone are not enough
-- database should be in sync for data integrity
+- database should be the same as validations
 
 
 ---
@@ -193,9 +193,9 @@ event_attendance_path(event, attendance)
 ```
 
 Lesson learned:
-- nested resources generate nested route helpers
+- nested resources create nested route helpers
 
-These are only significant errors ecnountered during the testing phase. There were many other tiny bugs that were not included in the readme file. 
+These are only some of the most important bugs happened during the testing phase. There were many other tiny bugs that were not included in the readme file. 
 
 
 ---
@@ -204,8 +204,8 @@ These are only significant errors ecnountered during the testing phase. There we
 
 - Event search/filtering
 - Real-time notifications
-- Responsive mobile UI
-- Event categories/tags
+- Good mobile UI
+- Event categories
 
 ---
 
@@ -222,4 +222,4 @@ bin/dev
 
 ---
 
-Built by Zara
+Built by Zarifa
